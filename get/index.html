@@ -18,11 +18,11 @@ a.btn.alt{background:#22462a}
 </style>
 <script>
 (function(){
-  var ios = "";   // App Store link: filled after the App Store Connect record exists
+  var ios = "https://apps.apple.com/app/id6846513542";
   var play = "https://play.google.com/store/apps/details?id=com.crocgames.crocondutyfixit";
   var ua = navigator.userAgent || "";
   var isIOS = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
-  if (isIOS && ios) location.replace(ios); else if (/Android/.test(ua)) location.replace(play);
+  if (isIOS) location.replace(ios); else if (/Android/.test(ua)) location.replace(play);
 })();
 </script>
 </head>
@@ -31,7 +31,7 @@ a.btn.alt{background:#22462a}
 <img src="../icon.png" alt="Croc on Duty: Fix-It icon">
 <h1>Croc on Duty: Fix-It</h1>
 <p>Free on iOS &amp; Android</p>
-<!-- App Store button: added with the App Store link --><p>App Store: coming soon</p>
+<a class="btn" href="https://apps.apple.com/app/id6846513542">App Store</a>
 <a class="btn alt" href="https://play.google.com/store/apps/details?id=com.crocgames.crocondutyfixit">Google Play</a>
 </main>
 </body>
